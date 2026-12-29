@@ -1,0 +1,22 @@
+[
+  {
+    "modid": "presence_footsteps_reforged",
+    "name": "Presence Footsteps Reforged",
+    "description": "Every block has its own footstep sounds, for you and for the mobs around you.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/presence-footsteps-reforged",
+    "authorList": [
+      "xy",
+      "Hurricaaane, Sollace and Paint_Ninja (Presence Footsteps)"
+    ],
+    "credits": "A 1.12.2 port of Presence Footsteps by Hurricaaane and Sollace, made from Paint_Ninja's Forge version.",
+    "logoFile": "presence_footsteps_reforged_logo.png",
+    "requiredMods": [
+      "mixinbooter"
+    ],
+    "dependencies": [
+      "mixinbooter"
+    ]
+  }
+]

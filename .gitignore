@@ -1,0 +1,24 @@
+# Build
+build/
+.gradle/
+out/
+bin/
+.rfg-classpath.txt
+
+# Run
+run/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+_docs/

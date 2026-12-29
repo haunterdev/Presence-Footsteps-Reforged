@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "com.xy.presence_footsteps_reforged.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "mixins.presence_footsteps_reforged.refmap.json",
+  "plugin": "com.xy.presence_footsteps_reforged.mixin.PresenceFootstepsMixinPlugin",
+  "client": [
+    "IMixinEntity",
+    "IMixinEntityLivingBase",
+    "MixinEntityLivingBase",
+    "MixinSoundManager"
+  ],
+  "mixins": [],
+  "server": []
+}

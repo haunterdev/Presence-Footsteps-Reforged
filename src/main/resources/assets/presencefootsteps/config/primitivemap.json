@@ -1,0 +1,16 @@
+{
+    "minecraft:block.anvil.step": "metalcompressed,hardmetal",
+    "minecraft:block.metal.step": "metal",
+    "minecraft:block.gravel.step": "gravel",
+    "minecraft:block.cloth.step": "rug",
+    "minecraft:block.snow.step": "snow",
+    "minecraft:block.wood.step": "wood",
+    "minecraft:block.ladder.step": "ladder",
+    "minecraft:block.stone.step@1.00_1.50": "hardmetal",
+    "minecraft:block.metal.step@1.00_1.50": "hardmetal",
+    "minecraft:block.stone.step": "brickstone",
+    "minecraft:block.slime.step": "mud,slime",
+    "minecraft:block.sand.step": "sand",
+    "minecraft:block.glass.step": "glass",
+    "minecraft:block.grass.step": "grass"
+}
