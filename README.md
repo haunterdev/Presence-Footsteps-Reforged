@@ -59,3 +59,5 @@ The jar lands in `build/libs/`. Requires JDK 8.
 ## License
 
 MIT, the license of the Presence Footsteps version this port is made from. See [LICENSE](LICENSE).
+
+Want a mod ported, or an old mod updated? Email me for a quote: thehaunterdev@gmail.com
