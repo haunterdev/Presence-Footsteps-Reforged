@@ -1,6 +1,6 @@
 # Presence Footsteps Reforged
 
-A 1.12.2 port of [Presence Footsteps](https://www.curseforge.com/minecraft/mc-mods/presence-footsteps) by Hurricaaane
+A 1.12 port of [Presence Footsteps](https://www.curseforge.com/minecraft/mc-mods/presence-footsteps) by Hurricaaane
 and Sollace, made from [Paint_Ninja's Forge version](https://modrinth.com/mod/presence-footsteps-forge).
 
 Every block has its own footstep sounds. Stone is rough, planks creak, grass rustles, sand and snow crunch, and rain
@@ -10,8 +10,7 @@ This is a client side mod.
 
 ## What this version adds
 
-- Minecraft 1.12.2, which neither of the two mods above has a version for.
-- Block, mob and material lists written for 1.12.2, with polished and rough stone told apart.
+- Rewritten block, mob and material lists, with polished and rough stone told apart.
 - An option to leave footsteps to Dynamic Surroundings when it is installed.
 - The `/pf` commands, for finding out what a block sounds like.
 
@@ -39,14 +38,19 @@ Dynamic Surroundings.
 
 ## Requirements
 
-- Minecraft 1.12.2
 - Forge 14.23.5.2860 or newer
 - [MixinBooter](https://www.curseforge.com/minecraft/mc-mods/mixin-booter) 9.1 or newer
 
 ## Changes from the original
 
-- Settings are in the config file. The settings screen is left out.
-- Steps on contraptions from Create are left out.
+- Settings are in the config file, in place of a settings screen.
+
+## Potential improvements
+
+- Future MC compatibility: blocks from [Future MC](https://www.curseforge.com/minecraft/mc-mods/future-mc) get the steps
+  of their material, and could get sounds of their own.
+
+If you want that, or sounds for the blocks of another mod, open an issue.
 
 ## Building
 
