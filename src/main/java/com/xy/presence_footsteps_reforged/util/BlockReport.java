@@ -123,8 +123,10 @@ public class BlockReport {
         addMessage(msg);
     }
 
+    /** The report is written on a worker thread, and the chat may only change on the game's own. */
     public static void addMessage(ITextComponent text) {
-        Minecraft.getMinecraft().ingameGUI.getChatGUI().printChatMessage(text);
+        Minecraft mc = Minecraft.getMinecraft();
+        mc.addScheduledTask(() -> mc.ingameGUI.getChatGUI().printChatMessage(text));
     }
 
     static Path getUniqueFileName(Path directory, String baseName, String ext) {

@@ -18,7 +18,7 @@ This is a client side mod.
 ## Features
 
 - More than 450 recordings, picked by the block under your feet and what grows on it.
-- Walking and running have sounds of their own, and sneaking is silent.
+- Walking and running have sounds of their own, and sneaking steps are silent.
 - Mobs make the sounds of the block they walk on when they set off and stop.
 - Set `locomotion` in the config to walk on four legs, or to fly with flapping wings.
 - Wet steps in the rain.
